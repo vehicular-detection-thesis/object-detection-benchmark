@@ -1,0 +1,5 @@
+train: /content/drive/MyDrive/Model/data/train/images
+val: /content/drive/MyDrive/Model/data/validation/images
+test: /content/drive/MyDrive/Model/data/test/images
+nc: 2
+name: ['no_carga', 'carga']
