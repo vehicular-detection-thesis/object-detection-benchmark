@@ -1,0 +1,21 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+.ipynb_checkpoints/
+
+.venv/
+venv/
+obj-detec/
+
+outputs/
+wandb/
+
+# Result artifacts we usually do not want to version
+results/**/weights/
+results/**/events.out.tfevents.*
+results/**/train_batch*.jpg
+results/**/val_batch*.jpg
+results/**/labels.jpg
+results/**/labels_correlogram.jpg
+results/**/results.png

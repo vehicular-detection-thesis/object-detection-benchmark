@@ -1,0 +1,30 @@
+# Base scientific stack
+numpy==1.23.1
+pandas
+Pillow
+matplotlib
+opencv-python
+
+# PyTorch stack (MUST be installed first for detectron2)
+torch==2.4.0
+torchvision==0.19.0
+
+# Object detection / tracking (detectron2 must come after torch)
+supervision==0.2.0
+ultralytics
+transformers
+timm
+git+https://github.com/facebookresearch/detectron2.git
+
+# Training / experiment tracking
+wandb
+lightning
+pytorch-lightning
+torchmetrics
+onnx
+
+# Dataset / notebook utilities
+roboflow
+ipympl
+numba
+PyDrive
