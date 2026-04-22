@@ -1,2 +1,0 @@
-"""Model workflow modules placeholder."""
-

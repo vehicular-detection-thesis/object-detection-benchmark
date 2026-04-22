@@ -12,6 +12,7 @@ outputs/
 wandb/
 
 # Result artifacts we usually do not want to version
+results/**/model_final.pth
 results/**/weights/
 results/**/events.out.tfevents.*
 results/**/train_batch*.jpg

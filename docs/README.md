@@ -10,7 +10,7 @@ Esta carpeta esta pensada para separar:
 - resultados y figuras
 - notas del sistema final
 
-del material ejecutable del repositorio, como notebooks, configs, resultados y codigo futuro en `src/`.
+del material ejecutable del repositorio, como notebooks, configs, resultados y artefactos.
 
 Documentos actuales:
 

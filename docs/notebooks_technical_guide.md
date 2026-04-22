@@ -324,6 +324,7 @@ Recomendación práctica:
 - `configs/data.yaml`: rutas de dataset para YOLO
 - `results/yolo/...`: resultados exportados de YOLO
 - `results/rt-detr/...`: resultados exportados de RT-DETR
+- `results/faster_rcnn/...`: resultados exportados o tablas de Faster R-CNN
 - `artifacts/lane_monitoring/detection_log.csv`: ejemplo de log final
 - `artifacts/lane_monitoring/detection_with_lanes_frame.png`: ejemplo de frame anotado
 

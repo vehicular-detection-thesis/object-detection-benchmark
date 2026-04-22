@@ -10,7 +10,6 @@ Este repo conserva principalmente:
 - notebooks limpios de benchmarking
 - resultados exportados de entrenamiento y validacion
 - artefactos de inferencia del sistema final
-- una base minima en `src/` para migrar logica desde notebooks hacia modulos Python
 
 ## Models Compared
 
@@ -27,6 +26,24 @@ La data principal no esta versionada en este repositorio. Se encuentra en Google
 - <https://drive.google.com/drive/folders/1tNCsP66nMceiMuKkGmakztsKvFeVhfAJ?usp=drive_link>
 
 En el repo solo se guardan referencias, configuraciones y artefactos derivados.
+
+## Weights Policy
+
+Los weights, checkpoints y modelos finales no se subirán al repositorio por temas de espacio.
+
+Eso incluye especialmente archivos como:
+
+- `best.pt`
+- `last.pt`
+- `model_final.pth`
+
+En esta branch se prioriza versionar:
+
+- notebooks
+- configuraciones
+- métricas exportadas
+- curvas y matrices relevantes
+- artefactos ligeros de inferencia
 
 ## Current Structure
 
@@ -47,13 +64,14 @@ En el repo solo se guardan referencias, configuraciones y artefactos derivados.
 │   ├── 03_Organize_And_Split_Dataset.ipynb
 │   └── 04_Count_YOLO_Classes.ipynb
 ├── results/
+│   ├── faster_rcnn/
 │   ├── yolo/
 │   └── rt-detr/
-├── src/
+├── docs/
 ├── README.md
 ├── SETUP.md
 ├── requirements.txt
-└── tesis_context.md
+└── ...
 ```
 
 ## Recommended Notebook Order
@@ -79,7 +97,7 @@ Model experiments:
 - `configs/`: configuraciones compartidas, como rutas de dataset
 - `results/`: salidas de entrenamiento y validacion exportadas por frameworks
 - `artifacts/`: archivos derivados del sistema final, por ejemplo logs y frames anotados
-- `src/`: espacio para modularizar funciones reutilizables en el futuro
+- `docs/`: documentacion extendida de tesis y guias tecnicas
 
 ## Reproducibility Notes
 
@@ -93,3 +111,19 @@ La documentacion extendida vive en `docs/`.
 
 - [docs/README.md](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/docs/README.md:1)
 - [docs/thesis_context.md](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/docs/thesis_context.md:1)
+- [docs/notebooks_technical_guide.md](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/docs/notebooks_technical_guide.md:1)
+
+En `docs/notebooks_technical_guide.md` puedes encontrar:
+
+- qué hace cada notebook principal
+- el flujo recomendado para ejecutarlos
+- notas prácticas para correrlos en Colab Pro
+- recomendaciones de uso de GPU entre NVIDIA A100 y NVIDIA L4
+- contexto técnico tomado de outputs reales de notebooks históricos
+
+## Demo Output
+
+El sistema final de monitoreo por carriles también tiene artefactos de salida asociados:
+
+- log de detecciones: [artifacts/lane_monitoring/detection_log.csv](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/artifacts/lane_monitoring/detection_log.csv:1)
+- video demo del sistema: <https://drive.google.com/file/d/1eup-ZbTosng1UAlA1uPWSruP2BqwRONX/view?usp=drive_link>

@@ -4,6 +4,7 @@ Resultados exportados de entrenamiento y validacion.
 
 Estructura actual:
 
+- `results/faster_rcnn/`: salidas y archivos derivados de Faster R-CNN
 - `results/yolo/`: salidas de YOLOv8
 - `results/rt-detr/`: salidas de RT-DETR
 
@@ -17,4 +18,3 @@ Tipicamente aqui viven:
 - checkpoints `best.pt` y `last.pt`
 
 Estos archivos son artefactos de experimentacion, no configuraciones fuente.
-
