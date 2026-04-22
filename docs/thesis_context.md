@@ -83,7 +83,7 @@ Los outputs derivados, como frames anotados y logs de detección, ahora se agrup
 
 - estimación dinámica de carriles en lugar de polígonos fijos
 - integración de tracking de objetos, por ejemplo con DeepSORT
-- migración de lógica de notebooks a módulos reutilizables en `src/`
+- modularización futura de lógica repetida fuera de notebooks, si el proyecto evoluciona hacia una estructura más orientada a código
 - mejor manejo de configuración mediante archivos dedicados en `configs/`
 - extensión a versiones más nuevas de YOLO u otros modelos híbridos
 
@@ -96,7 +96,7 @@ La branch está alineada actualmente con la siguiente estructura de alto nivel:
 - `configs/` para archivos de configuración reutilizables
 - `results/` para salidas exportadas de entrenamiento y validación
 - `artifacts/` para outputs de inferencia del sistema final
-- `src/` como espacio futuro para módulos reutilizables en Python
+- `docs/` para documentación técnica y contexto de tesis
 
 ## Referencia de Datos
 
@@ -106,4 +106,4 @@ El almacenamiento principal del dataset referenciado por el proyecto se encuentr
 
 ## Nota sobre la Branch Actual
 
-Esta branch sigue siendo principalmente notebook-first. La siguiente evolución natural es extraer progresivamente lógica estable de preprocessing, entrenamiento y evaluación hacia `src/`, sin perder la trazabilidad y claridad experimental de los notebooks.
+Esta branch sigue siendo principalmente notebook-first. La siguiente evolución natural es ordenar mejor configuraciones, documentación y resultados, sin perder la trazabilidad y claridad experimental de los notebooks.
