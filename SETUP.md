@@ -1,12 +1,12 @@
-# Setup Instructions
+# Instrucciondes de Configuración
 
-## Recommended Environment
+## Entorno Recomendado
 
 - Python `3.10.x`
 - `venv` local o Google Colab para ejecutar notebooks
 - GPU recomendada para entrenamiento de YOLOv8, RT-DETR y Faster R-CNN
 
-## Local Installation on macOS
+## Instalación Local en macOS
 
 Debido a compatibilidad de `detectron2`, esta branch funciona mejor si instalas en este orden:
 
@@ -35,7 +35,7 @@ pip install -r requirements.txt
 pip install git+https://github.com/facebookresearch/detectron2.git
 ```
 
-## Data and Paths
+## Data y Rutas
 
 La data principal vive en Google Drive y no en este repo:
 
@@ -55,20 +55,20 @@ test: /content/drive/MyDrive/Model/data/test/images
 
 Si ejecutas localmente, probablemente necesitaras adaptar esas rutas.
 
-## Execution Guidance
+## Guía de Ejecución
 
 - `preprocessing/` contiene el pipeline de preparacion de datos
 - `notebooks/` contiene los experimentos principales
 - `results/` contiene salidas ya exportadas de algunos entrenamientos
 - `artifacts/` contiene outputs del sistema final, como logs o frames anotados
 
-## Detectron2 Notes
+## Notas de Detectron2
 
 - `detectron2` necesita que `torch` ya exista antes de instalarse
 - en macOS puede fallar si se instala todo en una sola corrida
 - si usas Apple Silicon, valida compatibilidad de wheel y toolchain
 
-## Suggested Next Step
+## Siguiente Paso Sugerido
 
 Si quieres estabilizar aun mas esta branch, el siguiente paso natural es crear:
 
