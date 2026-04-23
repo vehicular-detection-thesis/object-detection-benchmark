@@ -2,7 +2,7 @@
 
 Repositorio de tesis para comparar modelos de deteccion de vehiculos en vigilancia de trafico, con foco en clasificacion de `carga` vs `no_carga` y monitoreo por carriles.
 
-## Scope
+## Alcance
 
 Este repo conserva principalmente:
 
@@ -11,7 +11,7 @@ Este repo conserva principalmente:
 - resultados exportados de entrenamiento y validacion
 - artefactos de inferencia del sistema final
 
-## Models Compared
+## Modelos Comparados
 
 - YOLOv8
 - Faster R-CNN con Detectron2
@@ -19,17 +19,17 @@ Este repo conserva principalmente:
 
 Segun el contexto actual de la tesis, YOLOv8 fue el modelo seleccionado por su mejor balance entre accuracy y latencia.
 
-## Data Location
+## Ubicación de la Data
 
 La data principal no esta versionada en este repositorio. Se encuentra en Google Drive:
 
 - <https://drive.google.com/drive/folders/1tNCsP66nMceiMuKkGmakztsKvFeVhfAJ?usp=drive_link>
 
-En el repo solo se guardan referencias, configuraciones y artefactos derivados.
+En este repositorio solo se guardan referencias, configuraciones y artefactos derivados.
 
-## Weights Policy
+## Política de Pesos
 
-Los weights, checkpoints y modelos finales no se subirán al repositorio por temas de espacio.
+Los weights (pesos) , checkpoints (puntos de control) y modelos finales no se subirán al repositorio por temas de espacio.
 
 Eso incluye especialmente archivos como:
 
@@ -45,7 +45,7 @@ En esta branch se prioriza versionar:
 - curvas y matrices relevantes
 - artefactos ligeros de inferencia
 
-## Current Structure
+## Estructura Actual
 
 ```text
 .
@@ -74,7 +74,7 @@ En esta branch se prioriza versionar:
 └── ...
 ```
 
-## Recommended Notebook Order
+## Orden Recomendado de Notebooks
 
 Preprocessing:
 
@@ -83,14 +83,14 @@ Preprocessing:
 3. `preprocessing/03_Organize_And_Split_Dataset.ipynb`
 4. `preprocessing/04_Count_YOLO_Classes.ipynb`
 
-Model experiments:
+Experimentos del modelo:
 
 1. `notebooks/YOLO_v8_model_clean.ipynb`
 2. `notebooks/RT_DETR_model_clean.ipynb`
 3. `notebooks/Fast_RCNN_baseline_clean.ipynb`
 4. `notebooks/Fast_RCNN_advanced_clean.ipynb`
 
-## Folder Intent
+## Propósito de la Carpeta
 
 - `preprocessing/`: preparacion del dataset y control de clases
 - `notebooks/`: experimentos y benchmarking por familia de modelo
@@ -99,15 +99,15 @@ Model experiments:
 - `artifacts/`: archivos derivados del sistema final, por ejemplo logs y frames anotados
 - `docs/`: documentacion extendida de tesis y guias tecnicas
 
-## Reproducibility Notes
+## Notas de Reproducibilidad
 
 - El entorno objetivo mas estable para esta branch es Python `3.10.x`
 - Para Detectron2, revisa [SETUP.md](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/SETUP.md:1)
 - `configs/data.yaml` asume rutas en Google Drive y puede requerir ajuste segun tu entorno
 
-## Documentation
+## Documentación
 
-La documentacion extendida vive en `docs/`.
+La documentación extendida vive en `docs/`.
 
 - [docs/README.md](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/docs/README.md:1)
 - [docs/thesis_context.md](/Users/chperezpelaez/Documents/Github/object-detection-benchmark/docs/thesis_context.md:1)
@@ -121,7 +121,7 @@ En `docs/notebooks_technical_guide.md` puedes encontrar:
 - recomendaciones de uso de GPU entre NVIDIA A100 y NVIDIA L4
 - contexto técnico tomado de outputs reales de notebooks históricos
 
-## Demo Output
+## Resultado de Demo
 
 El sistema final de monitoreo por carriles también tiene artefactos de salida asociados:
 
